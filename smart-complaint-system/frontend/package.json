@@ -18,7 +18,7 @@
     "start": "react-scripts start",
     "build": "react-scripts build"
   },
-  "proxy": "http://localhost:5000",
+   "proxy": "https://smart-complaint-system-woxi.onrender.com",
   "eslintConfig": {
     "extends": ["react-app"]
   },
